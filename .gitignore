@@ -1,0 +1,24 @@
+# --- Secrets: never commit (added 2026-12-24) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+local.settings.json
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.vault_pass*
+credentials.json
+service-account*.json
+*.secret
+secrets.local.*
